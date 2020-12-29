@@ -1,0 +1,1 @@
+* [**Home**](https://github.com/jonagamerpro1234/AdvancedChat/wiki)
