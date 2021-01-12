@@ -1,0 +1,135 @@
+```
+# |    AdvancedChat     |
+# | By jonagamerpro1234 |
+# |     Version 1.4.1   |
+# |_____________________|
+#
+# |Type| the types are the modes that exist according to the function they can be different or the same these are all the types that exist 
+# [Default | Custom | Group ]  , this options only works on certain options not all [Normal |Experimental]
+#
+# |Use default prefix|
+# if it is true it will use the prefix of the plugin itself, but if it is false it will use the prefix that you define in [Prefix: 'my server']
+# |ChatForma Type|
+# [Default] use default chat by minecraft 
+# [Custom] use the chat defined in [Custom-Format] 
+# [Group] use the chat defined in [Group.<name>] but you need to add the permission that you defined for the group
+# |ClearChat|
+#   [AutoClear] you can activate the automatic cleaning of the chat according to the number of ticks [Default | true]
+#   [Ticks] here you can define the time that the actions are automatically executed [Default | 24000], 24000 tick = 20 min
+Settings:
+  Update: true
+  Use-Default-Prefix: true 
+  Prefix: '&6[&bMy Server&6]&7'
+  ChatFormat-Type: custom
+  ClearChat:
+    AutoClear: true
+    Tick: 24000
+#
+# | Default |
+# | This section serves as an emergency backup in case any of the other functions do not work properly. |
+Default-Format: '<&f<name>&f> &f<msg>'
+#
+# | Custom |
+# | here you can customize the chat in a general way that affects both ranks, groups, and has all players |
+# | in custom we have a new function which is hover text this option only works if the type is in experimental its format is
+#
+# |Type: [normal] [hover] [click] [double] [experimental]
+#
+# |this option only works in hover to return to normal the chat change the type to [Normal]    
+#    HoverEvent:  
+#      Text: 'hello <name>'
+#      Color: AQUA
+#      Mode: Text there are three different modes which are [ Text | Entity | Item] the second and third are for testing, they can be removed at any time
+Custom-Format:
+  Text: '&6[&c<name>&6] &7<msg>'
+  Experimental-Text: '&6[&c<name>&6] '
+  Type: experimental
+  HoverEvent:
+    Text: '&ahello &d<name>'
+    Mode: Text
+  ClickEvent:
+    Action: 'say hello <name>'
+    Mode: Cmd
+#
+# | Groups |
+# | here you can customize the chat of different groups or ranks in a more specific way |
+# | with this format you can add more groups
+# | in group we have a new function which is hover text this option only works if the type is in experimental its format is
+# Groups:
+#   Default:
+#    Format: '&9|&e<name>&9|&8> &7<msg>'
+#    Permission: 'advancedchat.group.default'
+#    Type:  hover | experimental [Default | Type: normal ]
+#
+# |this option only works in experimental to return to normal the chat change the type to [Normal]    
+#    HoverEvent:  
+#      Text: 'hello <name>'
+#      Color: AQUA
+#
+Groups:
+  Default:
+    Format: '&9|&e<name>&9|&8> &7<msg>'
+    Experimental-Format: '&6[&c<name>&6] '
+    Permission: 'advancedchat.group.default'
+    Type: Normal
+    HoverEvent:
+      Text: '&6hello &b<name>'
+      Mode: Text
+  ClickEvent:
+    Action: 'say hello <name>'
+    Mode: Cmd
+  Admin:
+    Format: '&9|&e<name>&9|&8> &e<msg>'
+    Experimental-Format: '&6[&c<name>&6] '
+    Permission: 'advancedchat.group.admin'
+    Type: Normal
+    HoverEvent:
+      Text: '&6hello &b<name>'
+      Mode: Text
+  ClickEvent:
+    Action: 'say hello <name>'
+    Mode: Cmd
+  Owner:
+    Format: '&9|&e<name>&9|&8> &c<msg>'
+    Experimental-Format: '&6[&c<name>&6] '
+    Permission: 'advancedchat.group.owner'
+    Type: Normal
+    HoverEvent:
+      Text: '&6hello &b<name>'
+      Mode: Text
+  ClickEvent:
+    Action: 'say hello <name>'
+    Mode: Cmd
+#
+# |Translation of messages from AdvancedChat|
+# |Version: 1.4|
+#
+AdvancedChat:
+  ClearChat-Server: '&7The chat has been cleaned'
+  ClearChat-Player: '&7The chat has been cleaned by &b[&e<name>&b]'
+  No-Permission: '&cYou dont have permission to do that!'
+  No-Permission-Label: 'Ask the server owner or an administrator for help for more information.'
+  Error-Args: '&cUnknown Arguments'
+  Reload: '&aReload Completed'
+  Help-Mute: '&7Use &b/Mute &e<player> &7'
+  Help-UnMute: '&7Use &b/UnMute &e<player> &7'
+  Help-Cmd: '&7Use &b/AdvanceChat &8| &9/Ac &6Help &7 show more information of plugin'
+  Help-Msg:
+    - '&5> &b/AdvancedChat &8| &9/Ac &7these are the variants of the main plugin command'
+    - '&5> &b/AdvancedChat &6help &7show this same message'
+    - '&5> &b/AdvancedChat &6reload &7reload the plugin files'
+    - '&5> &b/AdvancedChat &6info &7shows information about the plugin'
+    - '&5> &b/AdvancedChat &6color &7 open color gui'
+    - '&5> &b/AdvancedChat &6player &e<player name> open the player settings'
+    - '&5> &b/Mute &e<player name> &7mute the player'
+    - '&5> &b/UnMute &e<player name> &7demute the player'
+  Mute-Player: '&e[&b<name>&e] &cis now muted!'
+  UnMute-Player: '&e[&b<name>&e] &ais now unmuted!'
+  Alert-Mute: '&e[!] &cright now you are muted'
+  No-Online-Player: '&cThis player does not exist or is not connected!'
+#
+# This is the end of the configuration ... [-_-] more things coming soon
+# 
+# | Config File
+# | Version 1.4.1
+```
