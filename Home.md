@@ -6,3 +6,4 @@ Here you can find information about the plugin so that you can configure it corr
 
 * [**Permissions List**][permissions]
 * [**Commands List**][commands]
+* [**Config File**](https://github.com/jonagamerpro1234/AdvancedChat/wiki/Config)
