@@ -1,0 +1,1 @@
+These are the different types that the plugin brings and which will allow you to choose the function you want to use, here below you can see a brief description of each type of what its function is.
